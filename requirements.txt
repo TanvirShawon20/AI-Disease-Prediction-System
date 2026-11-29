@@ -39,3 +39,4 @@ shap==0.52.0
 # PDF Report Generation
 # ==========================================
 reportlab==5.0.1
+gunicorn==27.0.1
