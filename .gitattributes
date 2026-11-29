@@ -1,0 +1,16 @@
+# Automatically detect text files
+* text=auto
+
+# Python source files
+*.py text eol=lf
+
+# Configuration and documentation
+*.txt text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+
+# Git configuration
+.gitignore text eol=lf
+
+# Environment example
+.env.example text eol=lf

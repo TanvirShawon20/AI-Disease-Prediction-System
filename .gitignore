@@ -1,12 +1,16 @@
+
 # Virtual Environment
 venv/
 
 # Python
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
-# Environment Variables
+# Environment Variables and Secrets
 .env
+.env.*
+!.env.example
 
 # Machine Learning Models
 *.pkl
@@ -20,13 +24,12 @@ __pycache__/
 # Local Database
 instance/
 
-.pytest_cache/
-
-.ipynb_checkpoints/
-
-# Raw datasets (optional if you don't want to commit them)
+# Raw Datasets
 data/raw/
 
-# OS Files
+# Generated Personal Reports
+generated_reports/
+
+# Operating System Files
 .DS_Store
 Thumbs.db

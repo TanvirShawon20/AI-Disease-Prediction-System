@@ -5,7 +5,14 @@ from flask import render_template
 from flask import Flask, jsonify
 
 from config import config
-from app.extensions import db, migrate, login_manager, csrf
+from app.extensions import (
+    db,
+    migrate,
+    login_manager,
+    csrf,
+    jwt,
+    cache,
+)
 
 
 
@@ -34,29 +41,91 @@ def create_app(config_name=None):
     )
 
     if env_name == "production":
+
+        required_variables = {
+            "SECRET_KEY": app.config.get("SECRET_KEY"),
+            "JWT_SECRET_KEY": app.config.get("JWT_SECRET_KEY"),
+            "DATABASE_URL": app.config.get("SQLALCHEMY_DATABASE_URI"),
+        }
+
+        missing_variables = [
+            name
+            for name, value in required_variables.items()
+            if not value
+        ]
+
+        if missing_variables:
+            raise RuntimeError(
+                "Missing production configuration: "
+                + ", ".join(missing_variables)
+            )
+
+        if len(app.config["SECRET_KEY"]) < 32:
+            raise RuntimeError(
+                "SECRET_KEY must be at least 32 characters long."
+            )
+
+        if len(app.config["JWT_SECRET_KEY"]) < 32:
+            raise RuntimeError(
+                "JWT_SECRET_KEY must be at least 32 characters long."
+            )
+
         if (
-            not app.config.get("SECRET_KEY")
-            or app.config["SECRET_KEY"] == "dev-only-change-me"
+            app.config["SECRET_KEY"]
+            == app.config["JWT_SECRET_KEY"]
         ):
             raise RuntimeError(
-                "Set a secure SECRET_KEY in production."
+                "SECRET_KEY and JWT_SECRET_KEY must be different."
             )
-
-        if not app.config.get("SQLALCHEMY_DATABASE_URI"):
-            raise RuntimeError(
-                "Set DATABASE_URL in production."
-            )
-
     db.init_app(app)
     migrate.init_app(app, db)
     login_manager.init_app(app)
     csrf.init_app(app)
+    jwt.init_app(app)
+    @jwt.unauthorized_loader
+    def handle_missing_jwt_token(error):
+        return {
+            "success": False,
+            "message": "Authentication token is required."
+        }, 401
+
+
+    @jwt.invalid_token_loader
+    def handle_invalid_jwt_token(error):
+        return {
+            "success": False,
+            "message": "Invalid authentication token."
+        }, 401
+
+
+    @jwt.expired_token_loader
+    def handle_expired_jwt_token(jwt_header, jwt_payload):
+        return {
+            "success": False,
+            "message": "Authentication token has expired. Please log in again."
+        }, 401
+
+
+    @jwt.revoked_token_loader
+    def handle_revoked_jwt_token(jwt_header, jwt_payload):
+        return {
+            "success": False,
+            "message": "Authentication token has been revoked."
+        }, 401
+
+
+    @jwt.needs_fresh_token_loader
+    def handle_fresh_token_required(jwt_header, jwt_payload):
+        return {
+            "success": False,
+            "message": "A fresh authentication token is required."
+        }, 401
+    cache.init_app(app)
 
     login_manager.login_view = "auth.login"
     login_manager.login_message = "Please log in to continue."
     login_manager.login_message_category = "warning"
 
-    # Import models so SQLAlchemy knows about every table.
     from app.models import (
         User,
         PredictionHistory,
@@ -64,9 +133,9 @@ def create_app(config_name=None):
         PredictionFeedback,
     )
 
-    # Import and register application blueprints.
     from app.auth import auth_bp
     from app.api import api_bp
+    from app.api_v1 import api_v1_bp
 
     app.register_blueprint(
         auth_bp,
@@ -77,6 +146,16 @@ def create_app(config_name=None):
         api_bp,
         url_prefix="/api",
     )
+
+    app.register_blueprint(
+        api_v1_bp,
+        url_prefix="/api/v1",
+    )
+
+    # Register interactive API documentation.
+    from app.documentation.api import register_api_documentation
+
+    register_api_documentation(app)
 
 
     @app.get("/")

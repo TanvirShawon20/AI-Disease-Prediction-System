@@ -1,3 +1,4 @@
+
 import pytest
 
 from app import create_app
@@ -6,18 +7,20 @@ from app.extensions import db
 
 @pytest.fixture()
 def app():
-    app = create_app("development")
 
-    app.config.update(
-        TESTING=True,
-        SQLALCHEMY_DATABASE_URI="sqlite://",
-        WTF_CSRF_ENABLED=False,
-        SECRET_KEY="test-secret-key",
-    )
+    app = create_app("testing")
 
     with app.app_context():
+
+        assert db.engine.url.database in (None, "", ":memory:"), (
+            "Tests must use an in-memory SQLite database. "
+            f"Current database: {db.engine.url}"
+        )
+
         db.create_all()
+
         yield app
+
         db.session.remove()
         db.drop_all()
 

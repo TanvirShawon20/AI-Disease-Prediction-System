@@ -1,0 +1,248 @@
+[
+  {
+    "name": "(vertigo) Paroymsal  Positional Vertigo",
+    "description": "Benign paroxysmal positional vertigo (BPPV) is an inner-ear balance disorder that can cause brief episodes of a spinning sensation when the head changes position. The model label is retained exactly as it appears in the trained model.",
+    "precautions": ["Arrange clinical assessment for new, recurrent, or persistent vertigo.", "Seek emergency care if dizziness occurs with sudden weakness, speech difficulty, or vision changes."],
+    "source": "https://medlineplus.gov/ency/article/001420.htm"
+  },
+  {
+    "name": "AIDS",
+    "description": "Acquired immunodeficiency syndrome (AIDS) is the most advanced stage of HIV infection, when immune-system damage makes certain serious infections and illnesses more likely. HIV testing and clinical assessment are required; symptoms alone cannot establish this diagnosis.",
+    "precautions": ["Seek confidential HIV testing and care from a qualified health service when indicated.", "People living with HIV should remain connected with their clinical team and follow their prescribed treatment plan."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids%E2%81%A3"
+  },
+  {
+    "name": "Acne",
+    "description": "Acne is a common skin condition in which hair follicles become clogged with oil and dead skin cells, producing blackheads, whiteheads, pimples, or deeper inflamed lesions.",
+    "precautions": ["Clean the skin gently and avoid aggressive scrubbing or picking lesions.", "Seek clinical advice for painful, persistent, or scarring acne."],
+    "source": "https://medlineplus.gov/ency/article/000873.htm"
+  },
+  {
+    "name": "Alcoholic hepatitis",
+    "description": "Alcohol-associated hepatitis is inflammation and injury of the liver related to alcohol use. It can range in severity and requires medical assessment; the model label is not a diagnosis of liver injury.",
+    "precautions": ["Avoid further alcohol exposure and seek professional support for stopping alcohol use; withdrawal can require medical supervision.", "Discuss all medicines, supplements, and herbal products with a clinician because some can affect the liver."],
+    "source": "https://medlineplus.gov/ency/article/000281.htm"
+  },
+  {
+    "name": "Allergy",
+    "description": "An allergy is an immune-system reaction to a substance that is usually harmless to most people. Reactions can range from localized symptoms to a severe, rapidly developing reaction called anaphylaxis.",
+    "precautions": ["Avoid a trigger that has been reliably identified and discuss testing or an action plan with a clinician.", "Seek emergency help for difficulty breathing or swelling of the tongue or throat."],
+    "source": "https://medlineplus.gov/ency/article/000005.htm"
+  },
+  {
+    "name": "Arthritis",
+    "description": "Arthritis is a broad term for disorders affecting joints; many types cause pain, stiffness, swelling, or reduced movement. The specific type and appropriate care require clinical evaluation.",
+    "precautions": ["Seek assessment for persistent joint pain, swelling, redness, or reduced movement.", "Use activity and joint-protection approaches recommended for the specific arthritis type by a healthcare professional."],
+    "source": "https://medlineplus.gov/arthritis.html"
+  },
+  {
+    "name": "Bronchial Asthma",
+    "description": "Asthma is a chronic condition in which airways become inflamed and narrowed, which can cause wheezing, coughing, chest tightness, and shortness of breath.",
+    "precautions": ["Follow an individualized asthma action plan and use prescribed medicines as directed.", "Seek urgent medical help for severe or worsening breathing difficulty."],
+    "source": "https://medlineplus.gov/ency/article/000141.htm"
+  },
+  {
+    "name": "Cervical spondylosis",
+    "description": "Cervical spondylosis refers to age-related wear-and-tear changes in the discs, cartilage, and joints of the neck. It may cause neck pain or stiffness and sometimes affect nearby nerves or the spinal cord.",
+    "precautions": ["Seek clinical assessment for persistent neck pain, numbness, weakness, or balance problems.", "Avoid forceful neck manipulation and obtain professional advice before starting neck exercises."],
+    "source": "https://medlineplus.gov/ency/article/000436.htm"
+  },
+  {
+    "name": "Chicken pox",
+    "description": "Chickenpox (varicella) is a contagious viral infection typically associated with an itchy, blister-like rash. It can be more serious in adults, pregnant people, infants, and people with weakened immune systems.",
+    "precautions": ["Avoid exposing others while contagious and follow local healthcare or public-health advice about isolation.", "Ask a healthcare professional about vaccination and seek prompt advice for high-risk people or complications."],
+    "source": "https://www.cdc.gov/chickenpox/about/"
+  },
+  {
+    "name": "Chronic cholestasis",
+    "description": "Cholestasis is a reduction or blockage of bile flow from the liver. Persistent cholestasis can have several causes and may be associated with itching, dark urine, pale stools, or jaundice.",
+    "precautions": ["Arrange medical evaluation to identify the cause rather than treating jaundice or itching as a standalone condition.", "Review medicines and supplements with a clinician; do not stop prescribed medicines without advice."],
+    "source": "https://medlineplus.gov/ency/article/000215.htm"
+  },
+  {
+    "name": "Common Cold",
+    "description": "The common cold is a usually mild viral infection of the upper respiratory tract, commonly causing a runny or stuffy nose, sneezing, sore throat, and cough.",
+    "precautions": ["Wash hands regularly, cover coughs and sneezes, and avoid close contact while ill.", "Seek medical advice for breathing difficulty, dehydration, persistent fever, or symptoms that worsen or fail to improve."],
+    "source": "https://medlineplus.gov/ency/article/000678.htm"
+  },
+  {
+    "name": "Dengue",
+    "description": "Dengue is a viral infection transmitted to people by infected Aedes mosquitoes. Illness can range from mild fever to severe dengue, which can be life-threatening.",
+    "precautions": ["Prevent mosquito bites and remove standing water where mosquitoes can breed.", "Seek prompt medical care for suspected dengue, especially if severe abdominal pain, repeated vomiting, bleeding, or marked weakness occurs."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue"
+  },
+  {
+    "name": "Diabetes ",
+    "description": "Diabetes is a chronic condition in which blood glucose is elevated because the body does not produce enough insulin or cannot use it effectively. The original model label includes a trailing space and is preserved exactly.",
+    "precautions": ["Obtain blood-glucose testing and ongoing care from a qualified healthcare professional.", "Follow an individualized plan for monitoring, nutrition, activity, medicines, and screening for complications."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/diabetes"
+  },
+  {
+    "name": "Dimorphic hemmorhoids(piles)",
+    "description": "Hemorrhoids (piles) are swollen veins in or around the anus and lower rectum. The model label is retained as supplied, although the usual medical spelling is hemorrhoids.",
+    "precautions": ["Avoid straining during bowel movements and discuss constipation management with a clinician.", "Seek assessment for rectal bleeding, severe pain, or persistent symptoms rather than assuming the cause is hemorrhoids."],
+    "source": "https://medlineplus.gov/hemorrhoids.html"
+  },
+  {
+    "name": "Drug Reaction",
+    "description": "A drug reaction is an unwanted response associated with a medicine. It may be a side effect or an allergic reaction; not every adverse drug effect is an allergy.",
+    "precautions": ["Record the medicine, dose, timing, and symptoms and contact the prescribing clinician or pharmacist for advice.", "Seek emergency help for trouble breathing, fainting, or swelling of the face, tongue, or throat; do not deliberately re-challenge a suspected medicine."],
+    "source": "https://medlineplus.gov/ency/article/000819.htm"
+  },
+  {
+    "name": "Fungal infection",
+    "description": "Fungal infections are illnesses caused by fungi and can affect the skin, nails, lungs, or other body sites. The type and severity vary, especially in people with weakened immune systems.",
+    "precautions": ["Keep affected skin clean and dry and avoid sharing personal items such as towels when a contagious skin infection is suspected.", "Seek medical advice for widespread, recurrent, deep, or persistent infection, especially if immunity is weakened."],
+    "source": "https://medlineplus.gov/fungalinfections.html"
+  },
+  {
+    "name": "GERD",
+    "description": "Gastroesophageal reflux disease (GERD) occurs when stomach contents repeatedly flow back into the esophagus and cause troublesome symptoms or irritation.",
+    "precautions": ["Discuss persistent or worsening reflux symptoms with a healthcare professional.", "Seek urgent assessment for new or severe chest pain, difficulty swallowing, vomiting blood, or black stools."],
+    "source": "https://medlineplus.gov/ency/article/000265.htm"
+  },
+  {
+    "name": "Gastroenteritis",
+    "description": "Gastroenteritis is inflammation of the stomach and intestines, commonly causing diarrhoea, vomiting, abdominal cramps, and sometimes fever. Causes include viruses, bacteria, and parasites.",
+    "precautions": ["Use safe food and drinking-water practices and wash hands carefully.", "Watch for dehydration, blood in stool, severe abdominal pain, or persistent vomiting and seek medical care when these occur."],
+    "source": "https://medlineplus.gov/gastroenteritis.html"
+  },
+  {
+    "name": "Heart attack",
+    "description": "A heart attack occurs when blood flow to part of the heart muscle is blocked or severely reduced, causing injury to the heart. It is a medical emergency.",
+    "precautions": ["Call the local emergency number immediately if a heart attack is suspected; do not wait to see whether symptoms pass.", "Do not drive yourself to hospital; follow emergency-service instructions."],
+    "source": "https://medlineplus.gov/ency/article/000195.htm"
+  },
+  {
+    "name": "Hepatitis B",
+    "description": "Hepatitis B is a viral infection of the liver that may be acute or chronic. Chronic infection can lead to cirrhosis and liver cancer.",
+    "precautions": ["Hepatitis B vaccination is an effective preventive measure; ask a qualified healthcare service about vaccination and testing.", "Avoid sharing needles or personal items contaminated with blood and use appropriate precautions to prevent blood and sexual transmission."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-b"
+  },
+  {
+    "name": "Hepatitis C",
+    "description": "Hepatitis C is a blood-borne viral infection that affects the liver and can become chronic. Testing is needed because many infected people have few or no early symptoms.",
+    "precautions": ["Avoid sharing needles or other equipment that may be contaminated with blood and use safe medical-injection practices.", "Seek testing and clinical care after possible exposure; there is currently no effective hepatitis C vaccine."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-c"
+  },
+  {
+    "name": "Hepatitis D",
+    "description": "Hepatitis D is a viral liver infection that occurs only in people who also have hepatitis B, because the hepatitis D virus requires hepatitis B virus to replicate.",
+    "precautions": ["Hepatitis B vaccination can prevent hepatitis D in people not already infected with hepatitis B.", "People with hepatitis B should discuss hepatitis D testing and liver-care follow-up with their clinician."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-d"
+  },
+  {
+    "name": "Hepatitis E",
+    "description": "Hepatitis E is a viral infection of the liver, usually transmitted through the faecal-oral route, often via contaminated drinking water. It can be more severe during pregnancy.",
+    "precautions": ["Use safe drinking water, sanitation, hand hygiene, and safe food preparation.", "Seek prompt medical advice for suspected hepatitis, particularly during pregnancy."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-e"
+  },
+  {
+    "name": "Hypertension ",
+    "description": "Hypertension is persistently elevated blood pressure. It often causes no obvious symptoms but increases the risk of heart disease, stroke, and kidney disease if uncontrolled; the model label includes a trailing space.",
+    "precautions": ["Have blood pressure measured and interpreted by a qualified healthcare professional.", "Follow the agreed monitoring and treatment plan; do not stop prescribed blood-pressure medicines without clinical advice."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+  },
+  {
+    "name": "Hyperthyroidism",
+    "description": "Hyperthyroidism occurs when the thyroid gland produces more thyroid hormone than the body needs, which can accelerate many body processes.",
+    "precautions": ["Seek clinical assessment and appropriate thyroid-function testing for suspected symptoms.", "Do not start or change thyroid medicines or iodine-containing supplements without professional advice."],
+    "source": "https://medlineplus.gov/ency/article/000356.htm"
+  },
+  {
+    "name": "Hypoglycemia",
+    "description": "Hypoglycemia means blood glucose is lower than normal. It can occur in people using certain diabetes medicines and may become a medical emergency when severe.",
+    "precautions": ["People at risk should follow a clinician-provided glucose-monitoring and low-glucose action plan.", "If a person is unconscious, having a seizure, or unable to swallow safely, seek emergency help and do not give food or drink by mouth."],
+    "source": "https://medlineplus.gov/ency/article/000386.htm"
+  },
+  {
+    "name": "Hypothyroidism",
+    "description": "Hypothyroidism is a condition in which the thyroid gland does not produce enough thyroid hormone, which can slow many body processes.",
+    "precautions": ["Seek medical assessment and thyroid-function testing when symptoms suggest an underactive thyroid.", "Take prescribed thyroid medicine only as directed and discuss dose changes with the treating clinician."],
+    "source": "https://medlineplus.gov/ency/article/000353.htm"
+  },
+  {
+    "name": "Impetigo",
+    "description": "Impetigo is a contagious bacterial infection of the outer skin, often producing sores that may blister, ooze, and form crusts.",
+    "precautions": ["Wash hands and avoid touching or sharing towels, clothing, or bedding that contacts affected skin.", "Seek clinical assessment and follow the prescribed treatment and advice about when close contact can resume."],
+    "source": "https://medlineplus.gov/impetigo.html"
+  },
+  {
+    "name": "Jaundice",
+    "description": "Jaundice is yellowing of the skin or eyes caused by an increased level of bilirubin. It is a sign that may have several underlying causes, not a disease diagnosis by itself.",
+    "precautions": ["New or unexplained jaundice requires prompt medical assessment to identify the underlying cause.", "Seek urgent care if jaundice occurs with severe abdominal pain, fever, confusion, or marked deterioration."],
+    "source": "https://medlineplus.gov/ency/article/000210.htm"
+  },
+  {
+    "name": "Malaria",
+    "description": "Malaria is a potentially life-threatening parasitic disease transmitted to people through bites from infected female Anopheles mosquitoes. Fever after possible exposure requires prompt assessment.",
+    "precautions": ["Reduce mosquito bites using locally recommended vector-control measures.", "Seek prompt testing and medical assessment for fever after living in or travelling to a malaria-risk area."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+  },
+  {
+    "name": "Migraine",
+    "description": "Migraine is a recurring headache disorder that can cause moderate-to-severe throbbing head pain, often with nausea and sensitivity to light or sound.",
+    "precautions": ["A headache diary may help a clinician identify individual triggers and patterns.", "Seek urgent assessment for a sudden unusually severe headache or a headache with new weakness, confusion, or vision or speech changes."],
+    "source": "https://medlineplus.gov/migraine.html"
+  },
+  {
+    "name": "Osteoarthristis",
+    "description": "Osteoarthritis is a joint disease involving gradual breakdown of joint tissues, commonly causing pain, stiffness, and reduced movement. The model label contains a spelling variation and is preserved exactly.",
+    "precautions": ["Discuss persistent joint pain or loss of function with a healthcare professional.", "Use individualized movement, exercise, and joint-management strategies recommended by a clinician or physiotherapist."],
+    "source": "https://medlineplus.gov/osteoarthritis.html"
+  },
+  {
+    "name": "Paralysis (brain hemorrhage)",
+    "description": "This model label appears to refer to paralysis or weakness associated with a brain haemorrhage (haemorrhagic stroke). Sudden weakness or paralysis may indicate a stroke and is a medical emergency; the label is not a confirmed diagnosis.",
+    "precautions": ["Call the local emergency number immediately for sudden facial drooping, one-sided weakness, speech difficulty, or sudden loss of coordination.", "Do not wait for symptoms to resolve and do not drive the affected person yourself."],
+    "source": "https://medlineplus.gov/hemorrhagicstroke.html"
+  },
+  {
+    "name": "Peptic ulcer diseae",
+    "description": "Peptic ulcer disease involves a sore in the lining of the stomach or duodenum. Common causes include Helicobacter pylori infection and use of certain anti-inflammatory medicines; the model label spelling is preserved.",
+    "precautions": ["Seek medical assessment for persistent upper-abdominal pain and follow testing or treatment advice for possible H. pylori infection.", "Do not start or continue anti-inflammatory pain medicines for ulcer symptoms without discussing risks with a clinician; seek urgent care for vomiting blood or black stools."],
+    "source": "https://medlineplus.gov/pepticulcer.html"
+  },
+  {
+    "name": "Pneumonia",
+    "description": "Pneumonia is an infection of one or both lungs that can cause the air sacs to fill with fluid or pus. Severity varies with the cause and the person's age and health.",
+    "precautions": ["Seek medical assessment for suspected pneumonia, especially with fever, cough, or shortness of breath.", "Get urgent medical help for severe breathing difficulty, confusion, or bluish lips or skin; ask a clinician about recommended vaccines."],
+    "source": "https://medlineplus.gov/pneumonia.html"
+  },
+  {
+    "name": "Psoriasis",
+    "description": "Psoriasis is a chronic inflammatory skin condition that can cause well-defined red or thickened patches with flaky scales. It is not contagious.",
+    "precautions": ["Seek professional advice for diagnosis and an individualized skin-care plan.", "Avoid scratching or injuring affected skin and discuss worsening or joint symptoms with a clinician."],
+    "source": "https://medlineplus.gov/ency/article/000434.htm"
+  },
+  {
+    "name": "Tuberculosis",
+    "description": "Tuberculosis (TB) is an infectious disease caused by bacteria that most often affects the lungs and spreads through the air. TB is preventable and curable with appropriate medical care.",
+    "precautions": ["Seek prompt testing for persistent cough, fever, night sweats, weight loss, or known TB exposure.", "Follow public-health and healthcare-worker instructions about infection control and complete the full prescribed treatment course."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+  },
+  {
+    "name": "Typhoid",
+    "description": "Typhoid fever is a systemic bacterial infection caused by Salmonella Typhi, usually spread through contaminated food or water. Laboratory testing is needed because symptoms overlap with other illnesses.",
+    "precautions": ["Use safe drinking water, thoroughly cooked food, and careful hand hygiene; ask a clinician about vaccination where appropriate.", "Seek medical care for persistent fever or severe illness and take antibiotics only as prescribed."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/typhoid/"
+  },
+  {
+    "name": "Urinary tract infection",
+    "description": "A urinary tract infection (UTI) is an infection involving part of the urinary system, often the bladder and sometimes the kidneys. It commonly causes painful or frequent urination.",
+    "precautions": ["Seek clinical assessment for suspected UTI; urine testing may be needed.", "Seek prompt care for fever, chills, vomiting, or pain in the back or side, which can indicate kidney involvement."],
+    "source": "https://medlineplus.gov/ency/article/000521.htm"
+  },
+  {
+    "name": "Varicose veins",
+    "description": "Varicose veins are enlarged, twisted veins visible beneath the skin, most often in the legs, usually due to weakened or damaged vein valves.",
+    "precautions": ["Discuss painful, changing, bleeding, or swollen veins with a healthcare professional.", "Regular movement and avoiding long uninterrupted periods of sitting or standing may help; follow individualized advice."],
+    "source": "https://medlineplus.gov/varicoseveins.html"
+  },
+  {
+    "name": "hepatitis A",
+    "description": "Hepatitis A is a viral liver infection commonly transmitted through contaminated food or water or close contact with an infected person. It does not cause chronic liver disease, although acute illness can be severe.",
+    "precautions": ["Use safe water, sanitation, food hygiene, and regular handwashing; ask a healthcare professional about hepatitis A vaccination.", "Seek clinical advice for jaundice or suspected hepatitis and avoid preparing food for others while infectious as advised by public-health staff."],
+    "source": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
+  }
+]
